@@ -18,3 +18,19 @@
 * `&&` : AND - evaluates if two values or expressions are both true.
 * `||` : OR - evaluates if at least one of multiple values or expressions is true.
 * `!` : NOT - negates the operator.
+
+## Scopes / Brackets
+* ( .. ) - round brackets
+* [ .. ] - square brackets
+* { .. } - curly brackets
+
+## Precedence Order
+1. scope - `()` | `[]` | `{}`
+2. exponentiation - `^`
+3. multiplication / division - `*` | `/`
+4. addition / subtraction - `+` | `-`
+5. comparison - `<` | `<=` | `>` | `>=`
+6. equality - `=` | `!=`
+7. logical - `!` | `&&` | `||`
+8. ternary - x `?` y `:` z
+
