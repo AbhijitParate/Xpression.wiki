@@ -17,8 +17,8 @@
 * `Sqrt(exp)` - returns square-root value of expression.
 
 ## Conditional
-* `If(condition, valueExp, elseExp)` 
-- returns value of `valueExp` if value of `conditionExp` evaluates to true else return value of `elseExp`.
+* `If(condition, valueExp, elseExp)`  
+  - returns value of `valueExp` if value of `conditionExp` evaluates to true else return value of `elseExp`.  
 
 ## Text
 * `Text(exp)` - returns TEXT value of expression. Ex. `Text(1+1)` -> `"2"`
