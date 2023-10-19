@@ -17,7 +17,7 @@
 ## Logical
 * `&&` : AND - evaluates if two values or expressions are both true.
 * `||` : OR - evaluates if at least one of multiple values or expressions is true.
-* `!` : NOT - negates the operator.
+* `!` : NOT - negates the expression.
 
 ## Scopes / Brackets
 * `( .. )` - round brackets
