@@ -20,9 +20,9 @@
 * `!` : NOT - negates the operator.
 
 ## Scopes / Brackets
-* ( .. ) - round brackets
-* [ .. ] - square brackets
-* { .. } - curly brackets
+* `( .. )` - round brackets
+* `[ .. ]` - square brackets
+* `{ .. }` - curly brackets
 
 ## Precedence Order
 1. scope - `()` | `[]` | `{}`
