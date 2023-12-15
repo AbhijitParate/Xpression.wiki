@@ -3,9 +3,9 @@
 * Text
 * Number
 
-#### WIP
+### Complex Types :
 * Date, Time, DateTime, etc
-* Abstract Data Types : Array, Set, Object, etc.
+* Array, Set, Map, Object, etc.
 
 ## Components
 * Literals - ex. `42`, `"Hello"`, `true`, `Null`
